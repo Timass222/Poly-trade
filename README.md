@@ -64,3 +64,7 @@ Volume: Imbalance Ratio, VWAP deviation.
 Training: Walk-Forward Validation на данных 2024-2025 гг.
 
 Performance: ~55% Accuracy на тестовой выборке на трети сделок.
+
+Приватные ключи хранятся только в .env и не загружаются в репозиторий.
+Используется Circuit Breaker для защиты депозита от "тильта" модели.
+Проверка IndexError и NetworkError на всех этапах (Binance, Poly API, Blockchain
